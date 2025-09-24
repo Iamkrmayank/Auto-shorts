@@ -1,0 +1,24 @@
+1
+00:00:02,1000 --> 00:00:08,860
+Once upon a time, in a lush forest, there lived a small mouse.
+
+2
+00:00:08,860 --> 00:00:13,340
+There was a huge bear, who lived in a neighboring cave.
+
+3
+00:00:13,340 --> 00:00:20,340
+The big bear, who had hibernated months ago, was still sleeping, and snoring loudly.
+
+4
+00:00:20,580 --> 00:00:27,340
+The little mouse went to him one day, to wake the bear up, because he could not sleep all
+
+5
+00:00:27,340 --> 00:00:31,340
+winter, due to the bear's noisy snoring.
+
+6
+00:00:31,340 --> 00:00:40,000
+Mr. Bear, hey Mr. Bear, hey, summer has come, you can wake up any time now.
+

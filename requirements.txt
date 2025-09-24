@@ -1,0 +1,15 @@
+# requirements.txt
+
+yt-dlp
+faster-whisper
+ffmpeg-python
+librosa
+spacy
+keybert
+python-dotenv
+requests
+boto3
+
+# Optional
+pyscenedetect
+opencv-python

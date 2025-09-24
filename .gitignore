@@ -1,0 +1,9 @@
+# Ensure ignore rules exist
+@'
+.env
+*.env
+.env.*
+'@ | Out-File -Encoding utf8 -Append .gitignore
+
+# Confirm Git will ignore it
+git check-ignore -v .env
